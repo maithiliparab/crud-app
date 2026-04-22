@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+
+<head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+
+      <div class="h-65 w-150 border shadow-lg mx-auto mt-50 border-blue-500 rounded-xl ">
+            <p id="message" class="text-center mt-2 text-green-600 font-medium"></p>
+            <div class="flex ml-20">
+                  <h1 class="mt-15">Email</h1>
+                  <input type="text" id="email"
+                        class="h-7 w-70 mt-15  ml-15 border border-blue-500 rounded-[5px] shadow-md"> <br>
+            </div>
+
+
+            <div class="flex ml-15">
+                  <h1 class="mt-5">Password</h1>
+                  <input type="password" id="password"
+                        class="h-7 w-70 mt-5  ml-13 border border-blue-500 rounded-[5px] shadow-md"> <br>
+            </div>
+            <div class="flex">
+                  <button class="py-1 px-15 mt-10 ml-55 border hover:bg-green-500 border-blue-500"
+                        onclick="a1()">Login</button>
+
+
+            </div>
+      </div>
+      <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+      <script type="module" src="auth.js"></script>
+
+</body>
+
+</html>

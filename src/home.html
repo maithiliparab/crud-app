@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-200">
+
+    <div class="md:h-150 md:w-350 ml-15 mt-10 shadow-lg bg-white h-130 w-100 ">
+        <button class="md:mt-16 mt-10 border px-10 ml-20 bg-red-500 h-10 text-white rounded-2xl" onclick="a3()"
+            id="message">create +
+
+        </button>
+
+        <button class="md:mt-16 border px-10 ml-20 bg-red-500 h-10 text-white rounded-2xl" onclick="a4()"
+            id="message">Delete
+
+        </button>
+
+        <button class="md:mt-16 border px-10 ml-20 bg-red-500 h-10 text-white rounded-2xl" onclick="a5()">
+            Update
+        </button>
+        <button class="md:mt-16 mt-4 border px-10 ml-20 bg-red-500 h-10 text-white rounded-2xl" onclick="read()">
+            Read
+        </button>
+        <button class="md:mt-16 border px-10 ml-20 bg-red-500 h-10 text-white rounded-2xl"
+            onclick="a2()">LogOut</button>
+        <p id="message1"></p>
+        <div class="max-h-96  overflow-y-auto">
+            <table class="md:ml-20 mt-10 md:w-[1000px] border w-90 ml-5 text-center">
+                <thead class="bg-gray-300 ">
+                    <tr>
+                        <th class="border p-2">ID</th>
+                        <th class="border p-2">Name</th>
+                        <th class="border p-2">Price</th>
+                        <th class="border p-2">Check</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="popup" class=" popup hidden fixed inset-0 flex justify-center bg-slate-200 items-center z-50">
+        <div class="bg-slate-300 p-10 py-30 rounded shadow-lg w-300 text-center">
+            <input type="text" id="pname" placeholder="Enter product name" class="w-full mb-3 p-2 border rounded">
+            <input type="number" id="price" placeholder="Enter price" class="w-full mb-4 p-2 border rounded">
+            <button onclick="createProduct()" class="bg-green-500 text-white px-4 py-2 rounded mr-2">
+                Create
+            </button>
+
+            <button onclick="closePopup()" class="popup bg-red-500 text-white px-4 py-2 rounded">
+                Close
+            </button>
+        </div>
+    </div>
+
+
+    <div id="popup1" class=" popup hidden fixed inset-0 flex justify-center bg-slate-200 items-center z-50">
+        <div class="bg-slate-300 p-10 py-30 rounded shadow-lg w-300 text-center">
+            <input type="text" id="pname1" placeholder="Enter product name" class="w-full mb-3 p-2 border rounded">
+            <input type="number" id="price1" placeholder="Enter price" class="w-full mb-4 p-2 border rounded">
+            <button onclick="update()" class="bg-green-500 text-white px-4 py-2 rounded mr-2">
+                Update
+            </button>
+
+            <button onclick="closePopup()" class="bg-red-500 text-white px-4 py-2 rounded">
+                Close
+            </button>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="module" src="auth.js"></script>
+</body>
+
+</html>
